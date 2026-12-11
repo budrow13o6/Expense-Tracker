@@ -2,15 +2,15 @@
  * Payday Ledger — Service Worker
  * Enables offline support and Android PWA installation by caching app assets.
  */
-
-const CACHE_NAME = 'payday-ledger-cache-v1';
+const CACHE_NAME = 'payday-ledger-cache-v2';
 
 // Core local files to pre-cache on install
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon.svg'
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 // Install event: cache core files immediately
