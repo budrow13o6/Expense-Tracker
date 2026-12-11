@@ -1,0 +1,19 @@
+{
+  "name": "Payday Ledger — Expense Tracker",
+  "short_name": "Payday Ledger",
+  "description": "Spreadsheet-style monthly and payday expense tracker with automated running balances.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
